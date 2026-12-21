@@ -51,7 +51,7 @@
     "jest-junit": "^17",
     "projen": "^0.105.42",
     "ts-jest": "^29",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6"
   },
   "dependencies": {
